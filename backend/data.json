@@ -1,0 +1,20 @@
+[
+  {
+    "district": "Pune",
+    "totalWorkers": 10234,
+    "activeProjects": 42,
+    "fundUtilization": 87
+  },
+  {
+    "district": "Nashik",
+    "totalWorkers": 8732,
+    "activeProjects": 35,
+    "fundUtilization": 78
+  },
+  {
+    "district": "Nagpur",
+    "totalWorkers": 9456,
+    "activeProjects": 39,
+    "fundUtilization": 82
+  }
+]
